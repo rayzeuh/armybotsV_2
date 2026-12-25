@@ -1,0 +1,7 @@
+name: ArmyBots
+version: 0.2.0
+main: fr.armybots.paper.ArmyBotsPlugin
+api-version: '1.21.11'
+permissions:
+  armybots.use:
+    default: op
